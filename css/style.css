@@ -33,9 +33,6 @@ body {
     filter: blur(8px); /* KUNCI 2: Bikin gambar blur */
     transform: scale(1.1); /* Biar pinggiran putih efek blur ketutup */
 }
-.judul1{
-
-}
 .judul2{
     margin-top:-10px;
     z-index: 1;
@@ -113,11 +110,6 @@ nav a {
     justify-content: center; /* Tengah kiri-kanan */
     align-items: flex-start; /* Mulai dari atas */
     padding-top: 50px;       /* Atur seberapa naik/turunnya di sini */
-    transition: 1.0s ease;
-}
-
-.box2 :hover {
-    transform: translateY(3px);
     transition: 1.0s ease;
 }
 
@@ -457,51 +449,160 @@ text-shadow:
 }
 /* proyek */
 
-.card-img {
-    width:100%;
-    height:180px;
-    object-fit:cover;
-    display:block;
-}
-
-.card-box {
-    padding:16px;
-}
-
-.card-tittle {
-    margin:0 0 8px;
-    font-size: 18px;
-    color: #111827;
+.skills-text h1{
+    display: flex;
     justify-content: center;
+   background: linear-gradient(135deg, #2e3192 0%, #1bffff 100%);;
+}
+.box1{
+    flex-direction: column;
+}
+.skill {
+flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  padding: 15px; /* Tambahan jarak dalam biar teks & logo tidak mepet garis */
+  background-color: #fff;
+  border-radius: 15px;
+  border: 1px solid black;
+  margin-left: 150px;
 }
 
-.card-text {
-    margin: 0 0 16px;
-    font-size :14px;
-    line-height: 1.5;
-    color: #4b5563;
+.skill img {
+    border-radius: 15px;
+    border:1px solid black;
+  width: 60px;          /* Ukuran lebar logo yang pas */
+  height: 60px;         /* Ukuran tinggi sama biar kotak presisi */
+  object-fit: cover;  /* Logo tampil utuh tanpa terpotong atau gepeng */
+  flex-shrink: 0;       /* Mencegah logo penyok saat teks di sebelahnya panjang */
 }
 
-.card-button {
-    display: inline-block;
-    padding: 8px 14px;
-    background-color: #2563eb;
-    color:#fff  ;
-    text-decoration: none;
-    border-radius: 8px;
-    font-size:14px;
+.skill h3 {
+    margin: 0 0 4px 0;
+    margin-top: 0px;
+    display: block;
 }
 
-.card-button:hover{
-    background-color: #2959bf;
-    color:#111827;
-    filter: blur(1px);
-    transform: translateY(3px);
-    transition: 1.0s ease;
+.skill p {
+  margin: 0;
+  font-size: 13px;    /* Ukuran huruf dikecilkan */
+  line-height: 1.4;   /* Jarak antarbaris agar tetap nyaman dibaca */
+  color: #555;        /* Warna abu-abu gelap agar kontras dengan judul */
 }
 
-.card-body {
-    padding: 16px 20px;
+.boxutama{
+    display: flex;
+    align-items: flex-start;
+    gap:25px;
+    padding: 20px;
+}
+
+.box1 ,.box2{
+    flex:1;
+    margin-top: 0;
+    padding-top: 0;
+}
+    
+.card {
+  background-color: #fff;
+  border-radius: 15px;
+  border: 1px solid black;
+  height: 480px;
+  width: 70%;
+  padding: 25px;          /* Biar teks tidak mepet ke border */
+  box-sizing: border-box; /* Biar lebar tetap pas 100% */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.bar-head {
+    display: flex;
+  justify-content: space-between;
+}
+
+.bar-head b{
+ margin-left: 300px;
+}
+
+.track {
+    display: flex;
+    background-color: #969696;
+    border-radius: 15px;
+    width: 100%;
+    height: 15px;
+    margin-top: 10px;
+}
+
+.fill-oranye {
+    margin-top: 0;
+    display: flex;
+    background-color: #fb8600;
+    border-radius: 15px;
+    width: 60%;
+    height: 15px;
+    
+}
+
+.fill-blue {
+    margin-top: 0;
+    display: flex;
+    background-color: #0092fb;
+    border-radius: 15px;
+    width: 40%;
+    height: 15px;
+    
+}
+
+.fill-yellow{
+    margin-top: 0;
+    display: flex;
+    background-color: #fffb00;
+    border-radius: 15px;
+    width: 30%;
+    height: 15px;
+    
+}
+
+.t-box {
+    border-radius: 15px;
+    background-color: #f3f3f3;
+    padding: 15px;
+}
+
+.boxutama{
+
+background: linear-gradient(179deg, #00bfff 0%, #ffffff 100%);
+
+}
+
+.skills-text h1 {
+    color: #e0dfdc;
+text-shadow:
+  0 -1px 0 #ffffff,
+  0 1px 0 #2e2e2e,
+  0 2px 0 #2c2c2c,
+  0 3px 0 #2a2a2a,
+  0 4px 0 #282828,
+  0 5px 0 #262626,
+  0 6px 0 #242424,
+  0 7px 0 #222222,
+  0 8px 0 #202020,
+  0 9px 0 #1e1e1e,
+  0 10px 0 #1c1c1c,
+  0 11px 0 #1a1a1a,
+  0 12px 0 #181818,
+  0 13px 0 #161616,
+  0 14px 0 #141414,
+  0 15px 0 #121212,
+  0 22px 30px rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(135deg, #2e3192 0%, #1bffff 100%);
+    margin: 0; /* KUNCI: Menghilangkan celah putih di atas & bawah "My Skills" */
+    padding: 15px 0; /* Opsional: biar bar judulnya tidak terlalu sempit */
 }
 
 .footer {
